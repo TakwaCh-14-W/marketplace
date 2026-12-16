@@ -1,0 +1,8 @@
+[
+  {"id": 1, "nom": "Tapis berbère de Gafsa", "categorie": "Textile", "artisan": "Salma Ouali", "origine": "Gafsa", "prix": 240, "stock": 3, "description": "Tissé main sur métier vertical, motifs géométriques traditionnels."},
+  {"id": 2, "nom": "Plat en céramique de Nabeul", "categorie": "Poterie", "artisan": "Hédi Chaabane", "origine": "Nabeul", "prix": 45, "stock": 8, "description": "Émaillé à la main, idéal pour le service ou la décoration."},
+  {"id": 3, "nom": "Babouches en cuir de Tunis", "categorie": "Cuir", "artisan": "Mounir Snoussi", "origine": "Tunis", "prix": 65, "stock": 5, "description": "Cuir tanné localement et cousu main en petite série."},
+  {"id": 4, "nom": "Collier en argent de Sidi Bouzid", "categorie": "Bijoux", "artisan": "Amel Ayari", "origine": "Sidi Bouzid", "prix": 120, "stock": 2, "description": "Argent ciselé à la main, motif tribal de la région."},
+  {"id": 5, "nom": "Panier en palmier de Gabès", "categorie": "Vannerie", "artisan": "Naceur Belkacem", "origine": "Gabès", "prix": 35, "stock": 6, "description": "Feuilles de palmier tressées, léger et résistant."},
+  {"id": 6, "nom": "Lampe en verre soufflé de Sousse", "categorie": "Décoration", "artisan": "Leïla Hamdi", "origine": "Sousse", "prix": 90, "stock": 0, "description": "Verre soufflé bouche, teinté dans la masse, pièce unique."}
+]
