@@ -1,3 +1,16 @@
+:root {
+  --rose: #9d174d;
+  --rose-fonce: #831843;
+  --rose-vif: #be185d;
+  --rose-pale: #fce7f3;
+  --texte: #3f1d2e;
+  --fond: #fff7fb;
+  --carte: #ffffff;
+  --bordure: #f3c6dc;
+  --erreur: #b42318;
+  --succes: #067647;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,8 +18,8 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  color: #3f1d2e;
-  background-color: #fff7fb;
+  color: var(--texte);
+  background-color: var(--fond);
   line-height: 1.5;
 }
 
@@ -15,19 +28,19 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 1rem 2rem;
-  background-color: #9d174d;
-  color: #ffffff;
+  background-color: var(--rose);
+  color: var(--carte);
 }
 
 .marque {
-  color: #ffffff;
+  color: var(--carte);
   font-weight: bold;
   text-decoration: none;
   font-size: 1.25rem;
 }
 
 nav a {
-  color: #ffffff;
+  color: var(--carte);
   margin-left: 1.2rem;
   text-decoration: none;
 }
@@ -44,7 +57,7 @@ main {
 
 .banniere {
   padding: 2.8rem 1.5rem;
-  background-color: #fce7f3;
+  background-color: var(--rose-pale);
   border-radius: 14px;
   text-align: center;
 }
@@ -53,7 +66,7 @@ main {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: 0.8rem;
-  color: #9d174d;
+  color: var(--rose);
   font-weight: bold;
 }
 
@@ -61,8 +74,8 @@ main {
   display: inline-block;
   margin-top: 1rem;
   padding: 0.75rem 1.4rem;
-  background-color: #be185d;
-  color: #ffffff;
+  background-color: var(--rose-vif);
+  color: var(--carte);
   border-radius: 8px;
   text-decoration: none;
 }
@@ -77,24 +90,24 @@ main {
 .grille-engagements article,
 .carte-produit {
   padding: 1rem;
-  background-color: #ffffff;
-  border: 1px solid #f3c6dc;
+  background-color: var(--carte);
+  border: 1px solid var(--bordure);
   border-radius: 10px;
 }
 
 .carte-produit h3 {
   margin-top: 0;
-  color: #831843;
+  color: var(--rose-fonce);
 }
 
 .artisan {
-  color: #9d174d;
+  color: var(--rose);
   font-size: 0.9rem;
 }
 
 .prix {
   font-weight: bold;
-  color: #831843;
+  color: var(--rose-fonce);
 }
 
 .outils-catalogue {
@@ -109,7 +122,7 @@ input,
 select,
 textarea {
   padding: 0.55rem;
-  border: 1px solid #d6a5bd;
+  border: 1px solid var(--bordure);
   border-radius: 6px;
   font: inherit;
 }
@@ -121,18 +134,18 @@ form {
 }
 
 .message-erreur {
-  color: #b42318;
+  color: var(--erreur);
   font-size: 0.95rem;
 }
 
 .message-succes {
-  color: #067647;
+  color: var(--succes);
   font-size: 0.95rem;
 }
 
 footer {
   padding: 1.2rem;
   text-align: center;
-  color: #7a4a60;
+  color: var(--rose-fonce);
   font-size: 0.9rem;
 }
