@@ -143,6 +143,14 @@ form {
   font-size: 0.95rem;
 }
 
+.panier-apercu {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  background-color: var(--rose-pale);
+  border-left: 4px solid var(--rose-vif);
+  border-radius: 8px;
+}
+
 footer {
   padding: 1.2rem;
   text-align: center;
