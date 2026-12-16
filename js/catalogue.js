@@ -3,6 +3,15 @@ const filtre = document.getElementById("filtre");
 const recherche = document.getElementById("recherche");
 let tousLesProduits = [];
 
+function echapperHtml(valeur) {
+  return String(valeur)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
 function normaliserTexte(texte) {
   return String(texte)
     .normalize("NFD")
@@ -17,10 +26,10 @@ function afficherProduits(produits) {
     .map(
       (p) => `
       <article class="carte-produit">
-        <h3>${p.nom}</h3>
-        <p class="artisan">${p.artisan} · ${p.origine}</p>
-        <p>${p.description}</p>
-        <p class="prix">${p.prix} DT TTC · ${p.stock > 0 ? "en stock" : "rupture"}</p>
+        <h3>${echapperHtml(p.nom)}</h3>
+        <p class="artisan">${echapperHtml(p.artisan)} · ${echapperHtml(p.origine)}</p>
+        <p>${echapperHtml(p.description)}</p>
+        <p class="prix">${echapperHtml(p.prix)} DT TTC · ${p.stock > 0 ? "en stock" : "rupture"}</p>
       </article>`
     )
     .join("");
