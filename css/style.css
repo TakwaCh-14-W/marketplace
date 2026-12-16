@@ -151,6 +151,14 @@ form {
   border-radius: 8px;
 }
 
+.provenance-artisan {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  background-color: #fdf2f8;
+  border-left: 4px solid var(--rose);
+  border-radius: 8px;
+}
+
 footer {
   padding: 1.2rem;
   text-align: center;
