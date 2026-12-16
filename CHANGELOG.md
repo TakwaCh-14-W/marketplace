@@ -12,6 +12,7 @@ Toutes les évolutions notables du marketplace Souk Nour, rédigées pour un lec
 ## Corrigé
 
 - Le formulaire de contact refuse désormais une adresse courriel sans arobase.
+- La quantité d'un article est plafonnée au stock disponible avant le calcul du total.
 
 ## Modifié
 
@@ -21,4 +22,4 @@ Toutes les évolutions notables du marketplace Souk Nour, rédigées pour un lec
 
 ## Divers
 
-- Ajout de 10 tests automatiques et des instructions de lancement dans le README.
+- Ajout de 11 tests automatiques et des instructions de lancement dans le README.

@@ -37,6 +37,10 @@ class TestPanier(unittest.TestCase):
     def test_arrondi_aux_centimes(self):
         self.assertEqual(calculer_total_panier([{"prix": 19.99, "quantite": 3}]), 59.97)
 
+    def test_quantite_plafonnee_au_stock(self):
+        lignes = [{"prix": 45, "quantite": 20, "stock": 8}]
+        self.assertEqual(calculer_total_panier(lignes), 360)
+
 
 class TestContact(unittest.TestCase):
     def test_email_valide(self):

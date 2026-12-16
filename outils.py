@@ -31,11 +31,17 @@ def valider_email(courriel: str) -> bool:
     return bool(re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", courriel.strip()))
 
 
+def quantite_plafonnee(quantite: int, stock: int) -> int:
+    """Borne une quantité entre 0 et le stock disponible."""
+    return max(0, min(int(quantite), int(stock)))
+
+
 def calculer_total_panier(lignes: Iterable[dict]) -> float:
-    """Calcule le total TTC d'un panier à partir des prix et quantités."""
+    """Calcule le total TTC d'un panier en plafonnant chaque quantité au stock."""
     total = 0.0
     for ligne in lignes:
-        total += ligne.get("prix", 0) * ligne.get("quantite", 0)
+        quantite = quantite_plafonnee(ligne.get("quantite", 0), ligne.get("stock", ligne.get("quantite", 0)))
+        total += ligne.get("prix", 0) * quantite
     return round(total, 2)
 
 
