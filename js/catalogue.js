@@ -1,0 +1,43 @@
+const listeProduits = document.getElementById("liste-produits");
+const filtre = document.getElementById("filtre");
+const recherche = document.getElementById("recherche");
+let tousLesProduits = [];
+
+function afficherProduits(produits) {
+  if (!listeProduits) return;
+  listeProduits.innerHTML = produits
+    .map(
+      (p) => `
+      <article class="carte-produit">
+        <h3>${p.nom}</h3>
+        <p class="artisan">${p.artisan} · ${p.origine}</p>
+        <p>${p.description}</p>
+        <p class="prix">${p.prix} DT TTC · ${p.stock > 0 ? "en stock" : "rupture"}</p>
+      </article>`
+    )
+    .join("");
+}
+
+function appliquerFiltres() {
+  const critere = filtre ? filtre.value : "toutes";
+  const terme = recherche ? recherche.value.trim().toLowerCase() : "";
+  const resultat = tousLesProduits.filter((p) => {
+    const categorieOk = critere === "toutes" || p.categorie === critere;
+    const nomOk = terme === "" || p.nom.toLowerCase().includes(terme);
+    return categorieOk && nomOk;
+  });
+  afficherProduits(resultat);
+}
+
+fetch("data/produits.json")
+  .then((reponse) => reponse.json())
+  .then((produits) => {
+    tousLesProduits = produits;
+    afficherProduits(produits);
+  })
+  .catch(() => {
+    if (listeProduits) listeProduits.innerHTML = "<p>Impossible de charger le catalogue.</p>";
+  });
+
+if (filtre) filtre.addEventListener("change", appliquerFiltres);
+if (recherche) recherche.addEventListener("input", appliquerFiltres);

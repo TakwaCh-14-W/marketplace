@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produits — Souk Nour</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="bandeau">
+    <a class="marque" href="index.html">Souk Nour</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="produits.html" aria-current="page">Produits</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="contenu">
+      <h1>Catalogue des produits</h1>
+      <p>Parcourez les créations des artisans partenaires.</p>
+      <div class="outils-catalogue">
+        <label for="filtre">Catégorie :</label>
+        <select id="filtre">
+          <option value="toutes">Toutes</option>
+          <option value="Textile">Textile</option>
+          <option value="Poterie">Poterie</option>
+          <option value="Cuir">Cuir</option>
+          <option value="Bijoux">Bijoux</option>
+          <option value="Vannerie">Vannerie</option>
+          <option value="Décoration">Décoration</option>
+        </select>
+        <label for="recherche">Recherche :</label>
+        <input type="search" id="recherche" placeholder="Nom du produit">
+      </div>
+      <div id="liste-produits" class="grille-produits" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer><p>© 2026 Souk Nour — Projet Gestion de Projet</p></footer>
+  <script src="js/catalogue.js"></script>
+</body>
+</html>
