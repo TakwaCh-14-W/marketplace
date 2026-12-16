@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3f1d2e;
+  background-color: #fff7fb;
+  line-height: 1.5;
+}
+
+.bandeau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #9d174d;
+  color: #ffffff;
+}
+
+.marque {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+nav a {
+  color: #ffffff;
+  margin-left: 1.2rem;
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.banniere {
+  padding: 2.8rem 1.5rem;
+  background-color: #fce7f3;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.etiquette {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: #9d174d;
+  font-weight: bold;
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.4rem;
+  background-color: #be185d;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.grille-engagements,
+.grille-produits {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grille-engagements article,
+.carte-produit {
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #f3c6dc;
+  border-radius: 10px;
+}
+
+.carte-produit h3 {
+  margin-top: 0;
+  color: #831843;
+}
+
+.artisan {
+  color: #9d174d;
+  font-size: 0.9rem;
+}
+
+.prix {
+  font-weight: bold;
+  color: #831843;
+}
+
+.outils-catalogue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+input,
+select,
+textarea {
+  padding: 0.55rem;
+  border: 1px solid #d6a5bd;
+  border-radius: 6px;
+  font: inherit;
+}
+
+form {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 520px;
+}
+
+.message-erreur {
+  color: #b42318;
+  font-size: 0.95rem;
+}
+
+.message-succes {
+  color: #067647;
+  font-size: 0.95rem;
+}
+
+footer {
+  padding: 1.2rem;
+  text-align: center;
+  color: #7a4a60;
+  font-size: 0.9rem;
+}
