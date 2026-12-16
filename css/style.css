@@ -149,3 +149,19 @@ footer {
   color: var(--rose-fonce);
   font-size: 0.9rem;
 }
+
+@media (max-width: 760px) {
+  .bandeau {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grille-engagements,
+  .grille-produits {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 1.2rem 1rem;
+  }
+}
