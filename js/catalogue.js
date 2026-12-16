@@ -3,6 +3,14 @@ const filtre = document.getElementById("filtre");
 const recherche = document.getElementById("recherche");
 let tousLesProduits = [];
 
+function normaliserTexte(texte) {
+  return String(texte)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
 function afficherProduits(produits) {
   if (!listeProduits) return;
   listeProduits.innerHTML = produits
@@ -18,15 +26,18 @@ function afficherProduits(produits) {
     .join("");
 }
 
-function appliquerFiltres() {
-  const critere = filtre ? filtre.value : "toutes";
-  const terme = recherche ? recherche.value.trim().toLowerCase() : "";
-  const resultat = tousLesProduits.filter((p) => {
+function filtrerProduits(produits, critere, terme) {
+  const rechercheTexte = normaliserTexte(terme);
+  return produits.filter((p) => {
     const categorieOk = critere === "toutes" || p.categorie === critere;
-    const nomOk = terme === "" || p.nom.toLowerCase().includes(terme);
+    const nomOk = rechercheTexte === "" || normaliserTexte(p.nom).includes(rechercheTexte);
     return categorieOk && nomOk;
   });
-  afficherProduits(resultat);
+}
+
+function appliquerFiltres() {
+  const terme = recherche ? recherche.value : "";
+  afficherProduits(filtrerProduits(tousLesProduits, filtre.value, terme));
 }
 
 fetch("data/produits.json")
